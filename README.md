@@ -2,7 +2,7 @@
 
 _Last updated / 最終更新日: 2026-06-12_
 
-Contact / お問い合わせ: **[your contact email]**
+Contact / お問い合わせ: **[matsuzaki@trustees.jp]**
 
 ---
 
